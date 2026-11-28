@@ -1,3 +1,5 @@
+SUBMISSION BY; JHON CONCEPCION & DONNA UY
+
 # Student Registration System
 
 A Java console program for registering students, validating their information, and displaying registered records.
